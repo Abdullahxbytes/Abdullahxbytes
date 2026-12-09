@@ -1,5 +1,4 @@
-
-
+<img src="octacat-removebg-preview.png" width="300" align="right" alt="Robotocat" />
 <p><b>Hey! wassup!</p>
 
 <p>I'm a BS Computer Science student, with a real soft spot for Cloud &amp; DevOps, software development, and problem-solving.</p>
@@ -7,7 +6,7 @@
 <p>Open source is where I want to grow the most. Reading real world codebases, sending contributions, and learning from maintainers is, in my view, the fastest way to become a better contributor.</p>
 
 <p>Also curious about where technology is heading: AI, cloud platforms, and the kind of software that makes a genuine difference to the people using it.</p>
-<img src="octacat-removebg-preview.png" width="300" align="left" alt="Robotocat" />
+
 <br />
 
 ## Technologies I've worked with
