@@ -12,7 +12,7 @@
 ## Technologies I've worked with
 
 <p>
-  <img src="https://skillicons.dev/icons?i=js,ts,cpp,html,css,react,nodejs,docker,ubuntu,aws,terraform,postgres&theme=dark" alt="JavaScript, TypeScript, C++, HTML, CSS, React, Node.js, Docker, Linux, AWS, PostgreSQL, Terraform, Git, GitHub, VS Code" />
+  <img src="https://skillicons.dev/icons?i=aws,terraform,js,ts,cpp,html,css,react,nodejs,docker,postgres&theme=dark" alt="JavaScript, TypeScript, C++, HTML, CSS, React, Node.js, Docker, Linux, AWS, PostgreSQL, Terraform" />
 </p>
 
 <br />
