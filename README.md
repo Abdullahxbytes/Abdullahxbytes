@@ -20,7 +20,7 @@
 
 
 
-## npm install your_coding_buddy
+## npm install <code>your_coding_buddy</code>
 
 I'm always up for a conversation about open source, internships, or interesting problems worth solving. Really appreciate pairing up for coding and projects 
 
@@ -31,5 +31,5 @@ I'm always up for a conversation about open source, internships, or interesting 
 <br />
 
 <p align="center">
-  <sub>Thanks for stopping by. Built with curiosity, coffee, and a lot of <code>git commit</code>.</sub>
+  <sub>Thanks for stopping by. Building with curiosity, coffee, and a lot of <code>git commit</code>.</sub>
 </p>
