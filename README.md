@@ -1,10 +1,4 @@
-<p>
-  <img src="octacat-removebg-preview.png" width="300" align="left" alt="Robotocat" />
-  <h1>Hey Bro!</h1>
-  <h3>Abdullah Here</h3>
-</p>
-
-<br clear="left" />
+<img src="octacat-removebg-preview.png" width="300" align="left" alt="Robotocat" />
 
 <p><b>Currently exploring and building in:</b> DevOps, open source, cloud computing, software engineering, and AI.</p>
 
