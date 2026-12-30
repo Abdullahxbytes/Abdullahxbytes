@@ -7,6 +7,7 @@
 
 
 
+<br />
 ## Technologies I've worked with
 
 <p>
