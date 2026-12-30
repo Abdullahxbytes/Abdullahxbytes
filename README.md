@@ -5,6 +5,20 @@
 
 <p>Open source is where I want to grow the most. Reading real world codebases, sending contributions, and learning from maintainers is, in my view, the fastest way to become a better contributor.</p>
 
+## Currently
+
+- Preparing for **Google Summer of Code 2027** in the React/Node stack, focusing on contributions that actually merge.
+- Building toward remote **AWS/cloud** work, with Terraform practice in progress.
+- MERN (Node) cohort work with 10Pearls Shine.
+
+## Featured projects
+
+- **[LMS-Agent](https://github.com/Abdullahxbytes/LMS-Agent)** — WhatsApp agent that watches the CUST student portal and reports marks, attendance, deadlines, materials and fees.
+- **[KaamPass](https://github.com/Abdullahxbytes/KaamPass)** — Multilingual (English/Roman Urdu/Urdu) platform helping informal workers and employers agree on work and build verified job history.
+- **[Roshni](https://github.com/Abdullahxbytes/roshni-agents-for-change)** — Pocket AI guide for safe walking for visually impaired users in Pakistan, with Urdu/English voice guidance. [Live app](https://frontend-wheat-eta-37.vercel.app)
+- **[SupportFlow](https://github.com/Abdullahxbytes/support-flow)** — Customer-support workspace with a React dashboard and chat, keeping humans in control of sensitive conversations.
+- **[CostFlow / Ai-Cost-Optimizer](https://github.com/Abdullahxbytes/Ai-Cost-Optimizer)** — Local-first platform to monitor and control AI-agent API spend with budgets, alerts and analytics.
+
 <p>Also curious about where technology is heading: AI, cloud platforms, and the kind of software that makes a genuine difference to the people using it.</p>
 
 <br />
