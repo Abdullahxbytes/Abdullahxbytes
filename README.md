@@ -5,7 +5,7 @@
 
 <p>Open source is where I want to grow the most. Reading real world codebases, sending contributions, and learning from maintainers is, in my view, the fastest way to become a better contributor.</p>
 
-
+<p>Currently, I'm sharpening my skills in AWS, Terraform and backend development. My goal is to contribute consistently to open-source projects, learn production engineering practices, and turn interesting problems into reliable software. </p>
 
 
 ## Technology stack 
