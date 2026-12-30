@@ -26,5 +26,5 @@ I'm always up for a conversation about open source, internships, or interesting 
 <br />
 
 <p align="center">
-  <sub>Thanks for stopping by. Building with curiosity, coffee, and a lot of <code>git commit</code>.</sub>
+  <sub>Are you actually reading this?  well thanks for stopping by then.</sub>
 </p>
