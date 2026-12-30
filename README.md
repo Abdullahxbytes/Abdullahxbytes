@@ -7,8 +7,8 @@
 
 
 
-<br />
-## Technologies I've worked with
+
+## Technology stack 
 
 <p>
   <img src="https://skillicons.dev/icons?i=aws,terraform,js,ts,cpp,html,css,react,nodejs,docker,postgres&theme=dark" alt="JavaScript, TypeScript, C++, HTML, CSS, React, Node.js, Docker, Linux, AWS, PostgreSQL, Terraform" />
